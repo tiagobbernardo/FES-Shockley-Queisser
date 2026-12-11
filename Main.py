@@ -366,7 +366,7 @@ def figura4(resultados, pasta_saida='gráficos teóricos'):
     print("Concluído.")
 
 
-def figura5(resultados, pasta_saida='gráficos teóricos'):
+def figura5(resultados, pasta_saida='Extras'):
     """Figura 5: Divisão Espectral na Célula Tandem (Perovskita + Silício)."""
     print("A desempenhar: Geração da Figura 5 (Espectro Célula Tandem)...", end=" ", flush=True)
     espectro = resultados['espectro']
@@ -394,7 +394,7 @@ def figura5(resultados, pasta_saida='gráficos teóricos'):
     print("Concluído.")
 
 
-def figura6(resultados, pasta_saida='gráficos teóricos'):
+def figura6(resultados, pasta_saida='Extras'):
     """Figura 6: Curvas I-V e P-V Individuais da Célula Tandem 4T."""
     print("A desempenhar: Geração da Figura 6 (Curvas I-V e P-V Tandem)...", end=" ", flush=True)
     tandem = resultados['tandem']
@@ -432,7 +432,7 @@ def figura6(resultados, pasta_saida='gráficos teóricos'):
     print("Concluído.")
 
 
-def figura7(resultados, pasta_saida='gráficos teóricos'):
+def figura7(resultados, pasta_saida='Extras'):
     """Figura 7: Efeito da Concentração Solar (CPV) na Eficiência."""
     print("A desempenhar: Geração da Figura 7 (Concentração Solar CPV)...", end=" ", flush=True)
     dados = resultados['cpv']['dados']
@@ -450,7 +450,7 @@ def figura7(resultados, pasta_saida='gráficos teóricos'):
     print("Concluído.")
 
 
-def figura8(resultados, pasta_saida='gráficos teóricos'):
+def figura8(resultados, pasta_saida='Extras'):
     """Figura 8: Colapso de Eficiência devido a Perdas Não-Radiativas (ERE)."""
     print("A desempenhar: Geração da Figura 8 (Perdas Não-Radiativas ERE)...", end=" ", flush=True)
     dados = resultados['perdas_ere']['dados']
@@ -498,8 +498,8 @@ def gerar_figuras(resultados):
 # ==============================================================================
 
 if __name__ == '__main__':
-    # Passo 1: Executa todos os cálculos
+    # Executar todos os cálculos
     resultados = executar_calculos()
     
-    # Passo 2: Gera os gráficos
+    #Gerar os gráficos
     gerar_figuras(resultados)
