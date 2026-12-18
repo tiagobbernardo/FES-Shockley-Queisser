@@ -77,14 +77,14 @@ No balanço energético do Silício sob $P_{\text{in}} = 1000,37$ W/m², **48,6%
 | `02_balanco_espectral_si.png` | Repartição espetral no Silício (pares, termalização e transmissão) |
 | `03_limite_sq_am15g.png` | Curva limite de Shockley–Queisser sob AM1.5G a 300 K |
 | `04_limite_sq_corpo_negro.png` | Curva limite de Shockley–Queisser no modelo de Corpo Negro (5778 K) |
-| `05_curva_iv_silicio.png` | Curva característica $J$–$V$ do Silício com retângulo de máxima potência |
-| `06_curva_pv_silicio.png` | Curva de densidade de potência $P$–$V$ do Silício |
-| `07_degradacao_termica_iv.png` | Evolução térmica das curvas $J$–$V$ do Silício (25 °C a 85 °C) |
+| `05_curva_iv_silicio.png` | Curva característica J–V do Silício com retângulo de máxima potência |
+| `06_curva_pv_silicio.png` | Curva de densidade de potência P–V do Silício |
+| `07_degradacao_termica_iv.png` | Evolução térmica das curvas J–V do Silício (25 °C a 85 °C) |
 | `08_eficiencia_temperatura_si.png` | Variação da eficiência limite do Silício com a temperatura |
 | `09_tandem_espectro.png` | Divisão espetral numa célula Tandem Perovskita/Silício |
-| `10_tandem_curvas_iv_pv.png` | Curvas $J$–$V$ e $P$–$V$ da célula Tandem de 4 terminais |
+| `10_tandem_curvas_iv_pv.png` | Curvas J–V e P–V da célula Tandem de 4 terminais |
 | `11_concentracao_cpv.png` | Eficiência limite do Silício sob concentração solar (1× a 1000×) |
-| `12_perdas_nao_radiativas_ere.png` | Penalização da curva $J$–$V$ do Silício em função do fator ERE |
+| `12_perdas_nao_radiativas_ere.png` | Penalização da curva J–V do Silício em função do fator ERE |
 
 ---
 
@@ -114,9 +114,9 @@ Para omitir qualquer gráfico durante a geração, basta comentar a linha corres
 
 ## Referências Bibliográficas
 
-* W. Shockley e H. J. Queisser (1961). *Detailed Balance Limit of Efficiency of p–n Junction Solar Cells*. Journal of Applied Physics, 32(3), 510–519. DOI: `10.1063/1.1736034`
-* ASTM International (2020). *ASTM G173-03: Standard Tables for Reference Solar Spectral Irradiances*. DOI: `10.1520/G0173-03R20`
-* S. Rühle (2016). *Tabulated values of the Shockley–Queisser limit for single junction solar cells*. Solar Energy, 130, 139–147. DOI: `10.1016/j.solener.2016.02.015`
-* P. Würfel e U. Würfel (2016). *Physics of Solar Cells: From Basic Principles to Advanced Concepts* (3.ª ed.). Wiley-VCH.
-* A. De Vos (1980). *Detailed balance limit of the efficiency of tandem solar cells*. Journal of Physics D: Applied Physics, 13(5), 839–846. DOI: `10.1088/0022-3727/13/5/018`
-* M. A. Alam e M. R. Khan (2019). *Shockley–Queisser triangle predicts the thermodynamic efficiency limits of arbitrarily complex multijunction bifacial solar cells*. PNAS, 116(48), 23966–23971. DOI: `10.1073/pnas.1910745116`
+* M. A. Alam and M. R. Khan. *Shockley–Queisser triangle predicts the thermodynamic efficiency limits of arbitrarily complex multijunction bifacial solar cells*. Proc. Natl. Acad. Sci. U.S.A., 116(48): 23966–23971, 2019. DOI: [10.1073/pnas.1910745116](https://doi.org/10.1073/pnas.1910745116).
+* ASTM International. *ASTM G173-03(2020): Standard tables for reference solar spectral irradiances: Direct normal and hemispherical on 37° tilted surface*. West Conshohocken, PA, 2020. Dados obtidos em PVEducation, *Standard Solar Spectra*.
+* A. De Vos. *Detailed balance limit of the efficiency of tandem solar cells*. J. Phys. D: Appl. Phys., 13(5): 839–846, 1980. DOI: [10.1088/0022-3727/13/5/018](https://doi.org/10.1088/0022-3727/13/5/018).
+* S. Rühle. *Tabulated values of the Shockley–Queisser limit for single junction solar cells*. Sol. Energy, 130: 139–147, 2016. DOI: [10.1016/j.solener.2016.02.015](https://doi.org/10.1016/j.solener.2016.02.015).
+* W. Shockley and H. J. Queisser. *Detailed balance limit of efficiency of p–n junction solar cells*. J. Appl. Phys., 32(3): 510–519, 1961. DOI: [10.1063/1.1736034](https://doi.org/10.1063/1.1736034).
+* H. Terças. *Física do Estado Sólido*, Aulas 4–7. LEFA, Instituto Superior de Engenharia de Lisboa, 2026–2027.
