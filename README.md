@@ -114,9 +114,9 @@ Para omitir qualquer gráfico durante a geração, basta comentar a linha corres
 
 ## Referências Bibliográficas
 
-* M. A. Alam and M. R. Khan. *Shockley–Queisser triangle predicts the thermodynamic efficiency limits of arbitrarily complex multijunction bifacial solar cells*. Proc. Natl. Acad. Sci. U.S.A., 116(48): 23966–23971, 2019. DOI: [10.1073/pnas.1910745116](https://doi.org/10.1073/pnas.1910745116).
-* ASTM International. *ASTM G173-03(2020): Standard tables for reference solar spectral irradiances: Direct normal and hemispherical on 37° tilted surface*. West Conshohocken, PA, 2020. Dados obtidos em PVEducation, *Standard Solar Spectra*.
-* A. De Vos. *Detailed balance limit of the efficiency of tandem solar cells*. J. Phys. D: Appl. Phys., 13(5): 839–846, 1980. DOI: [10.1088/0022-3727/13/5/018](https://doi.org/10.1088/0022-3727/13/5/018).
-* S. Rühle. *Tabulated values of the Shockley–Queisser limit for single junction solar cells*. Sol. Energy, 130: 139–147, 2016. DOI: [10.1016/j.solener.2016.02.015](https://doi.org/10.1016/j.solener.2016.02.015).
 * W. Shockley and H. J. Queisser. *Detailed balance limit of efficiency of p–n junction solar cells*. J. Appl. Phys., 32(3): 510–519, 1961. DOI: [10.1063/1.1736034](https://doi.org/10.1063/1.1736034).
 * H. Terças. *Física do Estado Sólido*, Aulas 4–7. LEFA, Instituto Superior de Engenharia de Lisboa, 2026–2027.
+* M. A. Alam and M. R. Khan. *Shockley–Queisser triangle predicts the thermodynamic efficiency limits of arbitrarily complex multijunction bifacial solar cells*. Proc. Natl. Acad. Sci. U.S.A., 116(48): 23966–23971, 2019. DOI: [10.1073/pnas.1910745116](https://doi.org/10.1073/pnas.1910745116).
+* A. De Vos. *Detailed balance limit of the efficiency of tandem solar cells*. J. Phys. D: Appl. Phys., 13(5): 839–846, 1980. DOI: [10.1088/0022-3727/13/5/018](https://doi.org/10.1088/0022-3727/13/5/018).
+* S. Rühle. *Tabulated values of the Shockley–Queisser limit for single junction solar cells*. Sol. Energy, 130: 139–147, 2016. DOI: [10.1016/j.solener.2016.02.015](https://doi.org/10.1016/j.solener.2016.02.015).
+* ASTM International. *ASTM G173-03(2020): Standard tables for reference solar spectral irradiances: Direct normal and hemispherical on 37° tilted surface*. West Conshohocken, PA, 2020. Dados obtidos em PVEducation, *Standard Solar Spectra*.
